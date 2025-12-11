@@ -1,0 +1,25 @@
+### .NET ###
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+.vs/
+
+### React ###
+girisci-turk-demo-ui/node_modules/
+girisci-turk-demo-ui/dist/
+girisci-turk-demo-ui/build/
+
+node_modules/
+dist/
+build/
+
+### Environment ###
+.env
+*.env
+
+### OS ###
+Thumbs.db
+.DS_Store

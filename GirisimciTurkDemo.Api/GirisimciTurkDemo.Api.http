@@ -1,0 +1,6 @@
+@GirisimciTurkDemo.Api_HostAddress = http://localhost:5135
+
+GET {{GirisimciTurkDemo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
